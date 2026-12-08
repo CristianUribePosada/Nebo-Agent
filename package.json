@@ -49,5 +49,11 @@
 		"katex": "^0.19.1",
 		"marked": "^18.4.0",
 		"marked-katex-extension": "^5.1.13"
+	},
+	"overrides": {
+		"estree-walker": "^3.0.0"
+	},
+	"resolutions": {
+		"estree-walker": "^3.0.0"
 	}
 }
