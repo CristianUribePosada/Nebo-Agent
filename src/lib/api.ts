@@ -1,7 +1,7 @@
 import type { AskHistoryItem, AskRequest, AskResponse } from './types';
 
 const API_BASE_URL = 'https://nebo-agent.onrender.com';
-const REQUEST_TIMEOUT_MS = 60_000;
+const REQUEST_TIMEOUT_MS = 120_000;
 
 export class ApiTimeoutError extends Error {
 	constructor(message = 'Request timed out') {
