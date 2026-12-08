@@ -51,9 +51,9 @@
 		"marked-katex-extension": "^5.1.13"
 	},
 	"overrides": {
-		"estree-walker": "^3.0.0"
-	},
-	"resolutions": {
-		"estree-walker": "^3.0.0"
-	}
+  "estree-walker": "2.0.2"
+},
+"resolutions": {
+  "estree-walker": "2.0.2"
+}
 }
